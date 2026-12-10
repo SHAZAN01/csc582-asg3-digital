@@ -1,6 +1,5 @@
 package de.neemann.digital.core.arithmetic;
 
-import de.neemann.digital.core.NodeException;
 import de.neemann.digital.core.element.ElementAttributes;
 import de.neemann.digital.core.element.ElementTypeDescription;
 import de.neemann.digital.core.element.Keys;
@@ -23,17 +22,14 @@ public class Sub extends Add {
             .addAttribute(Keys.BITS);
     // *INDENT-ON*
 
+    private static final Operation SUBTRACTION = (a, b, borrowIn) -> a - b - borrowIn;
+
     /**
      * Creates a new instance
      *
      * @param attributes the attributes
      */
     public Sub(ElementAttributes attributes) {
-        super(attributes);
-    }
-
-    @Override
-    public void readInputs() throws NodeException {
-        value = a.getValue() - b.getValue() - cIn.getValue();
+        super(attributes, SUBTRACTION);
     }
 }
