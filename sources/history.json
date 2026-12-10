@@ -1,0 +1,140 @@
+[
+  {
+    "track": "digital",
+    "repository": "https://github.com/hneemann/Digital.git",
+    "before": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+    "after": "31cd0d1b4b6cc5009f681dea692c17ed9303464a",
+    "old_path": "src/main/java/de/neemann/digital/core/arithmetic/Add.java",
+    "new_path": "src/main/java/de/neemann/digital/core/arithmetic/Add.java",
+    "source_url": "https://github.com/hneemann/Digital/commit/31cd0d1b4b6cc5009f681dea692c17ed9303464a",
+    "date": "2016-08-20",
+    "subject": "refactored the add-sub dependency",
+    "changed_paths": [
+      "src/main/java/de/neemann/digital/core/arithmetic/Add.java",
+      "src/main/java/de/neemann/digital/core/arithmetic/Sub.java"
+    ],
+    "before_url": "https://github.com/hneemann/Digital/blob/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/arithmetic/Add.java",
+    "after_url": "https://github.com/hneemann/Digital/blob/31cd0d1b4b6cc5009f681dea692c17ed9303464a/src/main/java/de/neemann/digital/core/arithmetic/Add.java"
+  },
+  {
+    "track": "quantlib",
+    "repository": "https://github.com/lballabio/QuantLib.git",
+    "before": "32bb59db30e8bb402a1b5d47c453f207d826c1fb",
+    "after": "aa7fd6312457eae9f4714031cd2a7dc7edff07e1",
+    "old_path": "ql/experimental/barrieroption/mcdoublebarrierengine.cpp",
+    "new_path": "ql/experimental/barrieroption/mcdoublebarrierengine.cpp",
+    "source_url": "https://github.com/lballabio/QuantLib/commit/aa7fd6312457eae9f4714031cd2a7dc7edff07e1",
+    "date": "2020-04-30",
+    "subject": "Remove redundant variables + Refactoring",
+    "changed_paths": [
+      "ql/experimental/barrieroption/mcdoublebarrierengine.cpp",
+      "ql/experimental/barrieroption/mcdoublebarrierengine.hpp"
+    ],
+    "before_url": "https://github.com/lballabio/QuantLib/blob/32bb59db30e8bb402a1b5d47c453f207d826c1fb/ql/experimental/barrieroption/mcdoublebarrierengine.cpp",
+    "after_url": "https://github.com/lballabio/QuantLib/blob/aa7fd6312457eae9f4714031cd2a7dc7edff07e1/ql/experimental/barrieroption/mcdoublebarrierengine.cpp"
+  },
+  {
+    "track": "blender",
+    "repository": "https://github.com/blender/blender.git",
+    "before": "47ce7bbecc57bf5a6e648d18db035d2ee78f43e7",
+    "after": "b550d0be23284b6fe1fd991a490d78e6d3b6ba25",
+    "old_path": "source/blender/editors/animation/anim_filter.c",
+    "new_path": "source/blender/editors/animation/anim_filter.cc",
+    "source_url": "https://github.com/blender/blender/commit/b550d0be23284b6fe1fd991a490d78e6d3b6ba25",
+    "date": "2023-06-08T12:59:01Z",
+    "subject": "Cleanup: Move anim_filter.c to C++",
+    "changed_paths": [
+      "source/blender/editors/animation/CMakeLists.txt",
+      "source/blender/editors/animation/anim_filter.cc"
+    ],
+    "before_url": "https://github.com/blender/blender/blob/47ce7bbecc57bf5a6e648d18db035d2ee78f43e7/source/blender/editors/animation/anim_filter.c",
+    "after_url": "https://github.com/blender/blender/blob/b550d0be23284b6fe1fd991a490d78e6d3b6ba25/source/blender/editors/animation/anim_filter.cc"
+  },
+  {
+    "track": "opencv",
+    "repository": "https://github.com/opencv/opencv.git",
+    "before": "db37d38eb4c1faa9dd98d5fcc89bae19c4843ef6",
+    "after": "ae93a81ec0808011788171fe1de6a3a19c459907",
+    "old_path": "modules/imgproc/src/color_yuv.simd.hpp",
+    "new_path": "modules/imgproc/src/color_yuv.simd.hpp",
+    "source_url": "https://github.com/opencv/opencv/commit/ae93a81ec0808011788171fe1de6a3a19c459907",
+    "date": "2026-07-03T07:53:13Z",
+    "subject": "Merge pull request #29389 from Prasadayus:cvtcolor_refactor",
+    "changed_paths": [
+      "hal/ipp/CMakeLists.txt",
+      "hal/ipp/include/ipp_hal_imgproc.hpp",
+      "hal/ipp/src/color_ipp.cpp",
+      "hal/ipp/src/precomp_ipp.hpp",
+      "modules/core/include/opencv2/core/private.hpp",
+      "modules/imgproc/src/color.hpp",
+      "modules/imgproc/src/color.simd_helpers.hpp",
+      "modules/imgproc/src/color_hsv.dispatch.cpp",
+      "modules/imgproc/src/color_hsv.simd.hpp",
+      "modules/imgproc/src/color_lab.cpp",
+      "modules/imgproc/src/color_rgb.dispatch.cpp",
+      "modules/imgproc/src/color_rgb.simd.hpp",
+      "modules/imgproc/src/color_yuv.dispatch.cpp",
+      "modules/imgproc/src/color_yuv.simd.hpp"
+    ],
+    "before_url": "https://github.com/opencv/opencv/blob/db37d38eb4c1faa9dd98d5fcc89bae19c4843ef6/modules/imgproc/src/color_yuv.simd.hpp",
+    "after_url": "https://github.com/opencv/opencv/blob/ae93a81ec0808011788171fe1de6a3a19c459907/modules/imgproc/src/color_yuv.simd.hpp"
+  },
+  {
+    "track": "git",
+    "repository": "https://github.com/git/git.git",
+    "before": "e73686f6e4a37183bff723ceff7cd74e50361fa8",
+    "after": "3fc4eab466a3758ff57d8c823f244e29550a48d2",
+    "old_path": "apply.c",
+    "new_path": "apply.c",
+    "source_url": "https://github.com/git/git/commit/3fc4eab466a3758ff57d8c823f244e29550a48d2",
+    "date": "2024-09-17T20:53:30Z",
+    "subject": "apply: refactor `struct image` to use a `struct strbuf`",
+    "changed_paths": [
+      "apply.c",
+      "t/t3436-rebase-more-options.sh",
+      "t/t4107-apply-ignore-whitespace.sh",
+      "t/t4124-apply-ws-rule.sh",
+      "t/t4125-apply-ws-fuzz.sh",
+      "t/t4138-apply-ws-expansion.sh"
+    ],
+    "before_url": "https://github.com/git/git/blob/e73686f6e4a37183bff723ceff7cd74e50361fa8/apply.c",
+    "after_url": "https://github.com/git/git/blob/3fc4eab466a3758ff57d8c823f244e29550a48d2/apply.c"
+  },
+  {
+    "track": "freecad",
+    "repository": "https://github.com/FreeCAD/FreeCAD.git",
+    "before": "5b30bdc2f0fca9a8c2613b471a7c218ebd96a0d3",
+    "after": "9b11c36708fc98b69d4db05abc12361cf889e784",
+    "old_path": "src/Base/Base64.h",
+    "new_path": "src/Base/Base64Filter.h",
+    "source_url": "https://github.com/FreeCAD/FreeCAD/commit/9b11c36708fc98b69d4db05abc12361cf889e784",
+    "date": "2023-10-10T16:28:30Z",
+    "subject": "Base/Toponaming: Refactor to extract filters to new file",
+    "changed_paths": [
+      "src/Base/Base64.cpp",
+      "src/Base/Base64.h",
+      "src/Base/Base64Filter.h",
+      "src/Base/CMakeLists.txt",
+      "src/Base/Reader.cpp",
+      "src/Base/Writer.cpp"
+    ],
+    "before_url": "https://github.com/FreeCAD/FreeCAD/blob/5b30bdc2f0fca9a8c2613b471a7c218ebd96a0d3/src/Base/Base64.h",
+    "after_url": "https://github.com/FreeCAD/FreeCAD/blob/9b11c36708fc98b69d4db05abc12361cf889e784/src/Base/Base64Filter.h"
+  },
+  {
+    "track": "linux",
+    "repository": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git",
+    "before": "7a839d9ed76f945d3b224e64904bf81f2bb7e9c0",
+    "after": "a4836d617168c883e18f570f30304e7f98978657",
+    "old_path": "fs/nfsd/nfsproc.c",
+    "new_path": "fs/nfsd/nfsproc.c",
+    "source_url": "https://github.com/torvalds/linux/commit/a4836d617168c883e18f570f30304e7f98978657",
+    "date": "2026-10-12T03:12:38Z",
+    "subject": "NFSD: Refactor nfsd_proc_create()",
+    "changed_paths": [
+      "fs/nfsd/nfsproc.c"
+    ],
+    "before_url": "https://github.com/torvalds/linux/blob/7a839d9ed76f945d3b224e64904bf81f2bb7e9c0/fs/nfsd/nfsproc.c",
+    "after_url": "https://github.com/torvalds/linux/blob/a4836d617168c883e18f570f30304e7f98978657/fs/nfsd/nfsproc.c"
+  }
+]

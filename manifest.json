@@ -1,0 +1,11 @@
+{
+  "track": "blender",
+  "baseline_commit": "47ce7bbecc57bf5a6e648d18db035d2ee78f43e7",
+  "upstream_commit": "b550d0be23284b6fe1fd991a490d78e6d3b6ba25",
+  "student_commit": "",
+  "selected_symbols": [],
+  "tool_versions": {},
+  "reproduce_command": "",
+  "contract": "",
+  "license": ""
+}

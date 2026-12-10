@@ -1,0 +1,260 @@
+{
+  "repository": "https://github.com/hneemann/Digital",
+  "files": [
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/BitsException.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/BitsException.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "d1664845d52e1ae81989dc0b1896e90f1af6ca26dab14902920433da244cacf6",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/BitsException.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/Model.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/Model.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "a6266d99aa34d449c381a21a205f20a85d073d4db1447766695b2a757c296586",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/Model.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/ModelEvent.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/ModelEvent.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "1e4abc9775a7b1aface14dc8a89b91921bf3383af407efad60ae0e4cfa41391b",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/ModelEvent.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/ModelStateObserver.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/ModelStateObserver.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "d88e81814aa81a6853905115c1dfb75ab0c5eaf464e6384ddf6ddd0ca199ffb1",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/ModelStateObserver.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/Node.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/Node.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "f9921ec2bc1ea70074df8754a8d687e012a71c947dde14e6780ceaa5765151a6",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/Node.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/NodeException.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/NodeException.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "f19eacf55f6413253d6f1bc2ec4e702784852d7393b3021fc2b8fda16db93c88",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/NodeException.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/Observable.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/Observable.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "f9ff205f73e2396ce44afbf42165030805dda893aae400ba237b2df4fdb1c277",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/Observable.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/ObservableValue.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/ObservableValue.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "69444be4bd16fb98584e80b5ecf5a50607858f24a77bd26f24bad542cbda2b8f",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/ObservableValue.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/ObservableValues.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/ObservableValues.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "a50285696ae470d7a97e6d37634e2fcdd1047f7b08573e340b987580bfd55517",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/ObservableValues.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/Observer.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/Observer.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "39224b127b3daf69c718d5f51fc25c7ad2a7c8462de010ef339813932ad71784",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/Observer.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/Signal.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/Signal.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "8fba6da9132b770d93a9ac0ccbe4e9051b66309796dc6ebe89383d38d4e01728",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/Signal.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/AttributeListener.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/AttributeListener.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "6c582750907a405e9af5e0cdd0c1eff6920cc9dccec9ddafbd9aae808a8600af",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/AttributeListener.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/Element.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/Element.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "b36e349bf73838cec43dc6fbd161efa780e853b9c4d633d23294338487f9a1a5",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/Element.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/ElementAttributes.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/ElementAttributes.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "817c4c27dc526854a81783b8443f9d177cb3d55cec0f9ea4d8f12091d6aab3ea",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/ElementAttributes.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/ElementFactory.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/ElementFactory.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "9b5e3addd32df1bbd3340dac93892bdc88437af6bd2b42668a7b4f1e09e68f4e",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/ElementFactory.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/ElementTypeDescription.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/ElementTypeDescription.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "e79ea6c4578003426620a25a05f39080727a512ac302f2da02e1045a41f8f199",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/ElementTypeDescription.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/ImmutableList.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/ImmutableList.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "70452e47a31cd367b60f296ede676165ae94ab2f75196fb0cb949d3ed6653b9f",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/ImmutableList.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/Key.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/Key.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "189755519d6860737b3fa0b1317655efc575ad300c82a00ea5c8efa1f67157ea",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/Key.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/Keys.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/Keys.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "f13cd059c133255935b0f74339bbd4a5b75f6239a0a10b23159b8f52ef311b01",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/Keys.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/PinDescription.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/PinDescription.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "593b984445238d004d282946b40aa36dc794c6c0c8aa56dc5321c675dc3d5c2e",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/PinDescription.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/PinDescriptions.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/PinDescriptions.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "43cce09a35086e6d5ae4aadbcb1d8107bb30e6d8b8f241d1aa627d96045deb06",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/PinDescriptions.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/PinInfo.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/PinInfo.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "8af872c7347b7bfc288deb666faaeade256c414faf5dd4685cd0be236de23504",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/PinInfo.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/element/Rotation.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/element/Rotation.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "4c9b39e4c65335527aa27f480fc00ccc19a291f9d27f830f8521b096d6f348f1",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/element/Rotation.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/io/IntFormat.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/io/IntFormat.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "d90aeeb64442d3aeb36dd05a318a7e8f8c23fcaa793d2ce5c7785144a31a390c",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/io/IntFormat.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/memory/DataField.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/memory/DataField.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "642a03affd96c65c62d6f95f643f3629efaa2c6355d9df3445d02d546ccf3a00",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/memory/DataField.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/wiring/Break.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/wiring/Break.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "7e6e2ff602c8c20cf72816f94041c2b9285733016e95251d01a41a998058bc87",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/wiring/Break.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/wiring/Clock.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/wiring/Clock.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "d3b6435597be88a462970fde52b4a59d8f53ebbe6a9a7e8479cd5098bfef5b76",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/wiring/Clock.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/digital/core/wiring/Reset.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/wiring/Reset.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "59d4024d36076819b51fe19d860624183e14014886cbb781e6f78e6434ead9aa",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/wiring/Reset.java"
+    },
+    {
+      "harness_path": "harness/digital-a4789afc/src/main/java/de/neemann/gui/language/Language.java",
+      "upstream_path": "src/main/java/de/neemann/gui/language/Language.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "unmodified copy",
+      "sha256": "855c20ecaedae23d95606cd297aea1378ac885d9b2951dd2173d491f001979c3",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/gui/language/Language.java"
+    },
+    {
+      "harness_path": "harness/stub/de/neemann/digital/lang/Lang.java",
+      "upstream_path": "src/main/java/de/neemann/digital/lang/Lang.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "stub (the real one needs XStream), returns the key",
+      "sha256": "2e34c8e02d1dfe1c544f31186a24fee97346f9f309380a793f95834f935dbdc6"
+    },
+    {
+      "harness_path": "reference/baseline/Add.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/arithmetic/Add.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "baseline copy",
+      "sha256": "ae1c6bc24057c7ff9b6971c74355469605fc9f17b4963e5b7e5eb2fa686e273b",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/arithmetic/Add.java"
+    },
+    {
+      "harness_path": "reference/baseline/Sub.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/arithmetic/Sub.java",
+      "upstream_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+      "status": "baseline copy",
+      "sha256": "cdd2497ddcf50356545198134fe749f0bf362fd9fb142c34d7baeca5b5e89818",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/arithmetic/Sub.java"
+    }
+  ]
+}
