@@ -50,10 +50,10 @@ public class Add extends Node implements Element {
     private final ObservableValue sum;
     private final ObservableValue cOut;
     private final long mask;
-    protected ObservableValue a;
-    protected ObservableValue b;
-    protected ObservableValue cIn;
-    protected long value;
+    private ObservableValue a;
+    private ObservableValue b;
+    private ObservableValue cIn;
+    private long value;
 
     /**
      * Create a new instance
