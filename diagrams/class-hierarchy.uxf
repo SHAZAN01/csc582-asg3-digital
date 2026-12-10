@@ -145,12 +145,13 @@ de.neemann.digital.core
       <h>230</h>
     </coordinates>
     <panel_attributes>bg=yellow
-v1 (before coding)
+v2 (as built)
 Sub gives Add an Operation through a
 protected constructor instead of
 overriding a method of Add.
-Open: nest Operation in Add, or put it
-in its own file?</panel_attributes>
+Operation is nested in Add, so the change
+stays in the two files.
+The constructor rejects null.</panel_attributes>
     <additional_attributes/>
   </element>
   <element>

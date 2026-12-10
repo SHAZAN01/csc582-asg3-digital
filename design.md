@@ -90,12 +90,30 @@ Small commits, all 14 tests run after each one:
 
 Any step can be undone with `git revert`.
 
-## Open question
+## Open question from v1, and what I did
 
-Should Operation be nested in Add or go in its own file (for example `ArithmeticOperation.java`)? Its own file would be
-nicer if Mul or Neg used it later. Nesting keeps the change inside the two files the assignment gives me. I'll decide
-when I write it.
+**Nested or its own file:** I nested it, as a protected interface in Add. The assignment limits me to the two files, and
+Operation only makes sense together with Add's carry rule (the carry is bit `bits` of the result). Sub sees it as an
+inherited member type, so it doesn't even need an import. If other components want it later, moving it to its own file
+is easy.
+
+**Something I missed in v1:** the new constructor can be given null. Then the NullPointerException would only show up
+later, in the middle of a simulation step. I added `Objects.requireNonNull(operation, "operation")` so it fails right
+away, when the component is created.
+
+## As built
+
+The final diff (`implementation.patch`) only touches Add.java and Sub.java and matches the class diagram.
+
+- Add: the nested interface, ADDITION, the operation field, the protected constructor, four fields changed from
+  protected to private, and readInputs() calls the operation.
+- Sub: the override and the NodeException import are gone, SUBTRACTION is added, and the constructor passes it to super.
+
+I also grepped the full Digital tree at a4789afc. Sub is the only subclass of Add, and the only other code that uses
+them (AddTest, SubTest) goes through the public API.
 
 ## Versions
 
-- v1: this version, written before any production code changed.
+- v1 (2cc65f1022): written before any production code changed.
+- v2: after step 4. Resolved the open question and added the null check. I updated the note on the class diagram. The
+  object diagram didn't need any changes, because the call path came out the way I had drawn it.
