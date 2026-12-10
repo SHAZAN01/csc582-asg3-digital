@@ -15,11 +15,13 @@ public class Sub extends Add {
     /**
      * The subtractors description
      */
+    // *INDENT-OFF*
     public static final ElementTypeDescription DESCRIPTION
             = new ElementTypeDescription(Sub.class, input("a"), input("b"), input("c_i"))
             .addAttribute(Keys.ROTATE)
             .addAttribute(Keys.LABEL)
             .addAttribute(Keys.BITS);
+    // *INDENT-ON*
 
     /**
      * Creates a new instance

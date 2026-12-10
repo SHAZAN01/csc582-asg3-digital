@@ -1,0 +1,6 @@
+# Astyle options: java style, 4 spaces, same as the rest of Digital.
+# Use: astyle --options=.astylerc <files>
+--style=java
+--indent=spaces=4
+--max-code-length=120
+--suffix=none

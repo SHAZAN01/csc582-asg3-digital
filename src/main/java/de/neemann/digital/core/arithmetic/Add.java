@@ -19,11 +19,13 @@ public class Add extends Node implements Element {
     /**
      * The adders description
      */
+    // *INDENT-OFF*
     public static final ElementTypeDescription DESCRIPTION
             = new ElementTypeDescription(Add.class, input("a"), input("b"), input("c_i"))
             .addAttribute(Keys.ROTATE)
             .addAttribute(Keys.LABEL)
             .addAttribute(Keys.BITS);
+    // *INDENT-ON*
 
     private final int bits;
     private final ObservableValue sum;
