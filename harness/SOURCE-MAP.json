@@ -255,6 +255,22 @@
       "status": "baseline copy",
       "sha256": "cdd2497ddcf50356545198134fe749f0bf362fd9fb142c34d7baeca5b5e89818",
       "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/a4789afc8c7b94a713e70ac88808907b1607a2d4/src/main/java/de/neemann/digital/core/arithmetic/Sub.java"
+    },
+    {
+      "harness_path": "reference/upstream-after/Add.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/arithmetic/Add.java",
+      "upstream_commit": "31cd0d1b4b6cc5009f681dea692c17ed9303464a",
+      "status": "upstream after copy",
+      "sha256": "970203640c880cd4e04994f939410b6ebb1de21174fec66e12679845aa439039",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/31cd0d1b4b6cc5009f681dea692c17ed9303464a/src/main/java/de/neemann/digital/core/arithmetic/Add.java"
+    },
+    {
+      "harness_path": "reference/upstream-after/Sub.java",
+      "upstream_path": "src/main/java/de/neemann/digital/core/arithmetic/Sub.java",
+      "upstream_commit": "31cd0d1b4b6cc5009f681dea692c17ed9303464a",
+      "status": "upstream after copy",
+      "sha256": "e95047b4b41746c474f763ec5e0286029bd8b20fd51e376a749bbb44ca8579db",
+      "verify_url": "https://raw.githubusercontent.com/hneemann/Digital/31cd0d1b4b6cc5009f681dea692c17ed9303464a/src/main/java/de/neemann/digital/core/arithmetic/Sub.java"
     }
   ]
 }

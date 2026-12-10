@@ -1,0 +1,30 @@
+# Test run, CSC 582 Asg 3, Digital track (Add/Sub)
+command:        tests/run_tests.sh reference/upstream-after
+recorded (UTC): 2026-12-10 12:08:28
+git HEAD:       322106391a96c3fdf0b1885f88dcb4c8064ec6db (+ uncommitted changes)
+os:             Linux 6.18.44-fc-v1478 x86_64
+javac:          javac 21.0.13.1
+java:           openjdk version "21.0.13.1" 2026-11-17
+
+harness sources match SOURCE-MAP.json (34 files)
+implementation under test: reference/upstream-after
+970203640c880cd4e04994f939410b6ebb1de21174fec66e12679845aa439039  reference/upstream-after/Add.java
+e95047b4b41746c474f763ec5e0286029bd8b20fd51e376a749bbb44ca8579db  reference/upstream-after/Sub.java
+java 21.0.13.1 (Ubuntu)
+PASS  TC01_add_w1_full_adder_truth_table           checks=16    digest=010a3e4788038c65
+PASS  TC02_sub_w1_full_subtractor_truth_table      checks=16    digest=38b4b595651aa025
+PASS  TC03_add_w4_exhaustive_and_upstream_vectors  checks=1038  digest=95fb80abb70c29e8
+PASS  TC04_sub_w4_exhaustive_and_upstream_vectors  checks=1034  digest=62007bdeb74d1ba4
+PASS  TC05_add_w8_boundaries_wraparound            checks=404   digest=42bd1164fd4199da
+PASS  TC06_sub_w8_boundaries_borrow                checks=404   digest=f5543e9729e2081a
+PASS  TC07_add_w16_boundaries_wraparound           checks=402   digest=2622c1c34bec6a36
+PASS  TC08_sub_w16_boundaries_borrow               checks=402   digest=41c39abe010c948a
+PASS  TC09_wide_widths_31_to_64_pinned_as_found    checks=216   digest=db969410b15158f6
+PASS  TC10_initial_state_empty_input               checks=16    digest=8421ae126c7ced25
+PASS  TC11_error_wrong_input_width_rejected        checks=8     digest=0c8ca863b3f69fa5
+PASS  TC12_descriptions_pins_and_attributes        checks=12    digest=20a05890d1016160
+PASS  TC13_dispatch_sub_through_add_reference      checks=6     digest=d288a485bd86ea0a
+PASS  TC14_aliased_inputs_independent_state        checks=21    digest=8a0fd204f21a46d2
+14 cases, 14 passed, 0 failed, 3995 checks
+
+exit status: 0
