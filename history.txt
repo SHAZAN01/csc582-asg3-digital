@@ -1,0 +1,34 @@
+# Every commit, oldest first, with the result of running the current tests on that commit's
+# src/main/java (made with ./tests/replay_history.sh). The commit that adds this file isn't listed.
+#
+# Commits that change production code, and the tests that cover each one:
+#   35406bc7b5  step 0  formatting only                       all 14 + check_format.sh
+#   e9a540ee1b  step 1  Add.Operation, ADDITION, protected ctor   TC01 TC03 TC05 TC07 TC09 TC12
+#   37487dfcc6  step 2  Sub passes SUBTRACTION, no override       TC02 TC04 TC06 TC08 TC13 TC14
+#   a02bf02dbc  step 3  a, b, cIn, value -> private              all 14 + it has to compile
+#   11ff3f1463  step 4  null check, int shift comment             all 14 + check_format.sh
+# The tests (d88afdcf22), the baseline results (4e02d157a9) and design v1 (2cc65f1022) came before the first
+# production change (35406bc7b5).
+#
+# commit      message                                                          result
+eb7ecc875b  Import Digital baseline (a4789afc) and test harness             14 cases, 14 passed, 0 failed, 3995 checks
+d88afdcf22  Add characterization tests for Add and Sub                      14 cases, 14 passed, 0 failed, 3995 checks
+4e02d157a9  Record baseline test results                                    14 cases, 14 passed, 0 failed, 3995 checks
+2cc65f1022  Design v1: UML diagrams and design.md                           14 cases, 14 passed, 0 failed, 3995 checks
+35406bc7b5  Step 0: Astyle setup, formatting only                           14 cases, 14 passed, 0 failed, 3995 checks
+e9a540ee1b  Step 1: Add uses an Operation for its arithmetic                14 cases, 14 passed, 0 failed, 3995 checks
+37487dfcc6  Step 2: Sub passes SUBTRACTION, remove its readInputs override  14 cases, 14 passed, 0 failed, 3995 checks
+a02bf02dbc  Step 3: make a, b, cIn and value private                        14 cases, 14 passed, 0 failed, 3995 checks
+11ff3f1463  Step 4: null check on operation, comment on the int shift       14 cases, 14 passed, 0 failed, 3995 checks
+0780061f7f  Design v2: resolve open question, update class diagram          14 cases, 14 passed, 0 failed, 3995 checks
+322106391a  Record test results for the refactored code                     14 cases, 14 passed, 0 failed, 3995 checks
+5f4d330fee  Add upstream result (31cd0d1b) for comparison                   14 cases, 14 passed, 0 failed, 3995 checks
+b9e860f46d  Add manifest, docs and implementation.patch                     14 cases, 14 passed, 0 failed, 3995 checks
+
+# git log of the production files
+eb7ecc8 2026-12-10 04:08:00 -0800 Import Digital baseline (a4789afc) and test harness
+35406bc 2026-12-10 04:08:13 -0800 Step 0: Astyle setup, formatting only
+e9a540e 2026-12-10 04:08:14 -0800 Step 1: Add uses an Operation for its arithmetic
+37487df 2026-12-10 04:08:16 -0800 Step 2: Sub passes SUBTRACTION, remove its readInputs override
+a02bf02 2026-12-10 04:08:17 -0800 Step 3: make a, b, cIn and value private
+11ff3f1 2026-12-10 04:08:19 -0800 Step 4: null check on operation, comment on the int shift
