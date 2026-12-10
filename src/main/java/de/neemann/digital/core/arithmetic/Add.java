@@ -6,6 +6,8 @@ import de.neemann.digital.core.element.ElementAttributes;
 import de.neemann.digital.core.element.ElementTypeDescription;
 import de.neemann.digital.core.element.Keys;
 
+import java.util.Objects;
+
 import static de.neemann.digital.core.ObservableValues.ovs;
 import static de.neemann.digital.core.element.PinInfo.input;
 
@@ -68,11 +70,13 @@ public class Add extends Node implements Element {
      * Creates a new instance which uses the given operation.
      *
      * @param attributes the attributes
-     * @param operation  the operation to use
+     * @param operation  the operation to use, not null
      */
     protected Add(ElementAttributes attributes, Operation operation) {
-        this.operation = operation;
+        this.operation = Objects.requireNonNull(operation, "operation");
         bits = attributes.get(Keys.BITS);
+        // int shift on purpose, same as the baseline (wrong carry for bits >= 32,
+        // see TC09 and limitations.md)
         this.mask = 1 << bits;
 
         this.sum = new ObservableValue("s", bits);
