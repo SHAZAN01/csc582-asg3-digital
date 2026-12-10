@@ -1,11 +1,52 @@
 {
-  "track": "blender",
-  "baseline_commit": "47ce7bbecc57bf5a6e648d18db035d2ee78f43e7",
-  "upstream_commit": "b550d0be23284b6fe1fd991a490d78e6d3b6ba25",
-  "student_commit": "",
-  "selected_symbols": [],
-  "tool_versions": {},
-  "reproduce_command": "",
-  "contract": "",
-  "license": ""
+  "track": "digital",
+  "baseline_commit": "a4789afc8c7b94a713e70ac88808907b1607a2d4",
+  "upstream_commit": "31cd0d1b4b6cc5009f681dea692c17ed9303464a",
+  "student_commit": "11ff3f14635fac74b1da04c080f58d1594708564",
+  "student_commit_note": "Last commit that changes production code (step 4). implementation.patch is git diff eb7ecc875b6fc969284213cf66ad7b38839a4ff3 11ff3f14635fac74b1da04c080f58d1594708564 -- src/main/java",
+  "repository_layout": {
+    "production_files": [
+      "src/main/java/de/neemann/digital/core/arithmetic/Add.java",
+      "src/main/java/de/neemann/digital/core/arithmetic/Sub.java"
+    ],
+    "baseline_copies": "reference/baseline/",
+    "upstream_copies": "reference/upstream-after/",
+    "harness": "harness/ (29 unmodified Digital files + 1 stub, see SOURCE-MAP.json)"
+  },
+  "selected_symbols": [
+    "de.neemann.digital.core.arithmetic.Add",
+    "de.neemann.digital.core.arithmetic.Add#readInputs()",
+    "de.neemann.digital.core.arithmetic.Add#writeOutputs()",
+    "de.neemann.digital.core.arithmetic.Add#Add(ElementAttributes)",
+    "de.neemann.digital.core.arithmetic.Add#Add(ElementAttributes, Add.Operation) [new, protected]",
+    "de.neemann.digital.core.arithmetic.Add.Operation#calc(long, long, long) [new, protected nested interface]",
+    "de.neemann.digital.core.arithmetic.Add#ADDITION [new, private static]",
+    "de.neemann.digital.core.arithmetic.Add#a, #b, #cIn, #value [protected -> private]",
+    "de.neemann.digital.core.arithmetic.Sub",
+    "de.neemann.digital.core.arithmetic.Sub#Sub(ElementAttributes)",
+    "de.neemann.digital.core.arithmetic.Sub#readInputs() [removed override]",
+    "de.neemann.digital.core.arithmetic.Sub#SUBTRACTION [new, private static]"
+  ],
+  "tool_versions": {
+    "jdk_recorded": "OpenJDK 21.0.13.1 (javac --release 8: Digital targets Java 1.8)",
+    "jdk_supported": "any JDK 8 or later",
+    "astyle": "Artistic Style 3.6.18 (options in .astylerc)",
+    "python": "3.13 (only for harness/make_source_map.py and tools/validate_bundle.py)",
+    "umlet_format": "UMLet/UMLetino 15.1 .uxf",
+    "os_recorded": "Linux x86_64 (the scripts also work on macOS)",
+    "maven": "not used, see limitations.md"
+  },
+  "reproduce_command": "./tests/run_tests.sh",
+  "reproduce_all": [
+    "./tests/run_tests.sh                           # my code, 14 cases",
+    "./tests/run_tests.sh reference/baseline        # original files",
+    "./tests/run_tests.sh reference/upstream-after  # upstream's version",
+    "./tests/replay_history.sh                      # tests at every commit",
+    "./tests/mutation_check.sh                      # 3 planted bugs are caught",
+    "./tests/check_format.sh                        # Astyle",
+    "python3 tools/validate_bundle.py ."
+  ],
+  "rollback_command": "git apply -R implementation.patch  (or: git revert 11ff3f1463 a02bf02dbc 37487dfcc6 e9a540ee1b 35406bc7b5)",
+  "contract": "Same s and c_o for the same a, b, c_i as the baseline a4789afc. Add: s = (a + b + c_i) mod 2^bits, c_o = carry. Sub: s = (a - b - c_i) mod 2^bits, c_o = borrow. Widths 1 and 4 tested with all inputs, 8 and 16 at boundary values incl. wrap-around and largest values. Widths 31, 32, 33, 48, 63, 64 kept as found, including the wrong carry from the int shift 1 << bits (not fixed). Also unchanged: names Add/Sub, inputs a, b, c_i, outputs s (bits wide) and c_o (1 bit), attributes rotation, Label, Bits, the public (ElementAttributes) constructor used by the element factory, all outputs 0 after Model.init with no inputs, BitsException on wrong input widths, Sub is still a subclass of Add, separate state when inputs are shared. Checked by the 14 cases in tests/java/csc582/characterization/AddSubCharacterization.java; expected results recorded in evidence/baseline.txt before any production change.",
+  "license": "GPL-3.0, same as Digital (see LICENSE). The @author tags in Add.java and Sub.java are kept; the harness files are unmodified Digital files."
 }
