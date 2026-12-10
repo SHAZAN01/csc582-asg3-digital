@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLObject</id>
+    <coordinates>
+      <x>40</x>
+      <y>20</y>
+      <w>260</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>_tc13:Unit_
+(test TC13)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLObject</id>
+    <coordinates>
+      <x>420</x>
+      <y>20</y>
+      <w>240</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>_model:Model_</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLObject</id>
+    <coordinates>
+      <x>40</x>
+      <y>180</y>
+      <w>260</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>_a:ObservableValue_
+--
+name = "a", bits = 4, value = 5</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLObject</id>
+    <coordinates>
+      <x>40</x>
+      <y>300</y>
+      <w>260</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>_b:ObservableValue_
+--
+name = "b", bits = 4, value = 7</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLObject</id>
+    <coordinates>
+      <x>40</x>
+      <y>420</y>
+      <w>260</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>_ci:ObservableValue_
+--
+name = "c", bits = 1, value = 0</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLObject</id>
+    <coordinates>
+      <x>420</x>
+      <y>250</y>
+      <w>240</w>
+      <h>115</h>
+    </coordinates>
+    <panel_attributes>_sub:Sub_
+--
+bits = 4
+mask = 16
+value = -2
+operation = SUBTRACTION</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLObject</id>
+    <coordinates>
+      <x>420</x>
+      <y>480</y>
+      <w>240</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>_SUBTRACTION:Add.Operation_
+--
+(a, b, c) -&gt; a - b - c</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLObject</id>
+    <coordinates>
+      <x>800</x>
+      <y>180</y>
+      <w>280</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>_sum:ObservableValue_
+--
+name = "s", bits = 4, value = 14 (0xE)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLObject</id>
+    <coordinates>
+      <x>800</x>
+      <y>330</y>
+      <w>280</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>_cOut:ObservableValue_
+--
+name = "c_o", bits = 1, value = 1</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>720</x>
+      <y>460</y>
+      <w>520</w>
+      <h>205</h>
+    </coordinates>
+    <panel_attributes>bg=yellow
+TC13: 5 - 7 - 0 on a 4-bit Sub
+1      tc13 -&gt; a.setValue(5), b.setValue(7), ci.setValue(0)
+1.1      a, b, ci -&gt; sub.hasChanged()   (sub observes them)
+1.2      sub -&gt; model.addToUpdateList(sub)
+2      tc13 -&gt; model.doStep() -&gt; doMicroStep()
+2.1      model -&gt; sub.readInputs()   (code inherited from Add)
+2.1.1      sub -&gt; SUBTRACTION.calc(5, 7, 0) returns -2
+2.2      model -&gt; sub.writeOutputs()
+2.2.1      sub -&gt; sum.setValue(-2): masked to 4 bits = 14
+2.2.2      sub -&gt; cOut.setValue((-2 &amp; 16) != 0 ? 1 : 0) = 1
+3      tc13 reads sum = 14, cOut = 1 (borrow)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>290</x>
+      <y>40</y>
+      <w>140</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+2 doStep()</panel_attributes>
+    <additional_attributes>10.0;10.0;130.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>160</x>
+      <y>70</y>
+      <w>20</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+1 setValue</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>530</x>
+      <y>70</y>
+      <w>20</w>
+      <h>190</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+nodes / 2.1, 2.2</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;180.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>290</x>
+      <y>200</y>
+      <w>140</w>
+      <h>80</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-&gt;
+a / observer 1.1</panel_attributes>
+    <additional_attributes>10.0;10.0;130.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>290</x>
+      <y>305</y>
+      <w>140</w>
+      <h>35</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-&gt;
+b / observer 1.1</panel_attributes>
+    <additional_attributes>10.0;25.0;130.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>290</x>
+      <y>345</y>
+      <w>140</w>
+      <h>115</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-&gt;
+cIn / observer 1.1</panel_attributes>
+    <additional_attributes>10.0;105.0;130.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>530</x>
+      <y>355</y>
+      <w>20</w>
+      <h>135</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+operation
+2.1.1</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;125.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>650</x>
+      <y>210</y>
+      <w>160</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+sum 2.2.1</panel_attributes>
+    <additional_attributes>10.0;60.0;150.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>650</x>
+      <y>330</y>
+      <w>160</w>
+      <h>50</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+cOut 2.2.2</panel_attributes>
+    <additional_attributes>10.0;10.0;150.0;40.0</additional_attributes>
+  </element>
+</diagram>

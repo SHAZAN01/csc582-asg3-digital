@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>40</x>
+      <y>20</y>
+      <w>260</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>/Node/
+de.neemann.digital.core
+--
++readInputs() {abstract}
++writeOutputs() {abstract}</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>360</x>
+      <y>20</y>
+      <w>300</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;interface&gt;&gt;
+Element
+--
++setInputs(inputs: ObservableValues)
++getOutputs(): ObservableValues</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>40</x>
+      <y>180</y>
+      <w>520</w>
+      <h>380</h>
+    </coordinates>
+    <panel_attributes>*Add*
+--
++DESCRIPTION: ElementTypeDescription {static}
+-ADDITION: Operation {static}  = (a, b, c) -&gt; a + b + c
+-bits: int
+-mask: long   = 1 &lt;&lt; bits  (int shift, kept as is)
+-operation: Operation
+-a, b, cIn: ObservableValue   (was #protected)
+-value: long                   (was #protected)
+-sum, cOut: ObservableValue
+--
++Add(attributes: ElementAttributes)
+#Add(attributes: ElementAttributes, operation: Operation)
++setInputs(inputs: ObservableValues)
++readInputs()   // value = operation.calc(a, b, cIn)
++writeOutputs()
++getOutputs(): ObservableValues
+--
+Does: pins, width checks, state and the
+read/write cycle. Only the math is delegated.</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>660</x>
+      <y>300</y>
+      <w>380</w>
+      <h>140</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;interface&gt;&gt;
+Add.Operation
+--
++calc(a: long, b: long, carryIn: long): long
+--
+Only the math. Gets three values,
+can't see Add's fields.</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>660</x>
+      <y>520</y>
+      <w>170</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;lambda&gt;&gt;
+Add.ADDITION</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>870</x>
+      <y>520</y>
+      <w>170</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;lambda&gt;&gt;
+Sub.SUBTRACTION</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>40</x>
+      <y>720</y>
+      <w>520</w>
+      <h>165</h>
+    </coordinates>
+    <panel_attributes>*Sub*
+--
++DESCRIPTION: ElementTypeDescription {static}
+-SUBTRACTION: Operation {static}  = (a, b, c) -&gt; a - b - c
+--
++Sub(attributes: ElementAttributes)  // super(attributes, SUBTRACTION)
+--
+Only picks subtraction. No overrides,
+doesn't use any inherited field.</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1100</x>
+      <y>160</y>
+      <w>300</w>
+      <h>110</h>
+    </coordinates>
+    <panel_attributes>ObservableValue
+de.neemann.digital.core
+--
++getValue(): long
++setValue(v: long)   // masks to its bits</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>1080</x>
+      <y>300</y>
+      <w>390</w>
+      <h>230</h>
+    </coordinates>
+    <panel_attributes>bg=yellow
+v1 (before coding)
+Sub gives Add an Operation through a
+protected constructor instead of
+overriding a method of Add.
+Open: nest Operation in Add, or put it
+in its own file?</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>140</x>
+      <y>100</y>
+      <w>20</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>450</x>
+      <y>100</y>
+      <w>20</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>270</x>
+      <y>550</y>
+      <w>20</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;170.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>550</x>
+      <y>360</y>
+      <w>120</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+m2=-operation 1</panel_attributes>
+    <additional_attributes>10.0;10.0;110.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>735</x>
+      <y>430</y>
+      <w>20</w>
+      <h>100</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>945</x>
+      <y>430</y>
+      <w>20</w>
+      <h>100</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>550</x>
+      <y>520</y>
+      <w>120</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=.&gt;
+default</panel_attributes>
+    <additional_attributes>10.0;10.0;110.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>550</x>
+      <y>570</y>
+      <w>415</w>
+      <h>240</h>
+    </coordinates>
+    <panel_attributes>lt=.&gt;
+passes to super(...)</panel_attributes>
+    <additional_attributes>10.0;230.0;405.0;230.0;405.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>550</x>
+      <y>190</y>
+      <w>560</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+m2=-a, -b, -cIn 3</panel_attributes>
+    <additional_attributes>10.0;10.0;550.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>550</x>
+      <y>230</y>
+      <w>560</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+m2=-sum, -cOut 2</panel_attributes>
+    <additional_attributes>10.0;10.0;550.0;10.0</additional_attributes>
+  </element>
+</diagram>

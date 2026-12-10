@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>40</x>
+      <y>20</y>
+      <w>260</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>/Node/
+de.neemann.digital.core
+--
++readInputs() {abstract}
++writeOutputs() {abstract}</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>360</x>
+      <y>20</y>
+      <w>300</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;interface&gt;&gt;
+Element
+--
++setInputs(inputs: ObservableValues)
++getOutputs(): ObservableValues</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>40</x>
+      <y>180</y>
+      <w>480</w>
+      <h>250</h>
+    </coordinates>
+    <panel_attributes>*Add (baseline a4789afc)*
+--
++DESCRIPTION: ElementTypeDescription {static}
+-bits: int
+-mask: long   = 1 &lt;&lt; bits
+-sum, cOut: ObservableValue
+#a, b, cIn: ObservableValue
+#value: long
+--
++Add(attributes: ElementAttributes)
++setInputs(inputs: ObservableValues)
++readInputs()   // value = a + b + cIn
++writeOutputs()
++getOutputs(): ObservableValues</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>40</x>
+      <y>530</y>
+      <w>480</w>
+      <h>110</h>
+    </coordinates>
+    <panel_attributes>*Sub (baseline a4789afc)*
+--
++DESCRIPTION: ElementTypeDescription {static}
+--
++Sub(attributes: ElementAttributes)
++readInputs()   // OVERRIDE: value = a - b - cIn</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLNote</id>
+    <coordinates>
+      <x>700</x>
+      <y>360</y>
+      <w>440</w>
+      <h>170</h>
+    </coordinates>
+    <panel_attributes>bg=red
+Problem: Sub.readInputs() reads Add's
+protected fields a, b, cIn and writes
+value. Sub depends on how Add stores its
+data, so changing Add can break Sub.</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>760</x>
+      <y>180</y>
+      <w>280</w>
+      <h>110</h>
+    </coordinates>
+    <panel_attributes>ObservableValue
+de.neemann.digital.core
+--
++getValue(): long
++setValue(v: long)   // masks to its bits</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>140</x>
+      <y>100</y>
+      <w>20</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>450</x>
+      <y>100</y>
+      <w>20</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;.</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;80.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>270</x>
+      <y>420</y>
+      <w>20</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>510</x>
+      <y>370</y>
+      <w>80</w>
+      <h>240</h>
+    </coordinates>
+    <panel_attributes>lt=.&gt;
+reads #a #b #cIn,
+writes #value</panel_attributes>
+    <additional_attributes>10.0;230.0;70.0;230.0;70.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>510</x>
+      <y>210</y>
+      <w>260</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+m2=#a, #b, #cIn 3</panel_attributes>
+    <additional_attributes>10.0;10.0;250.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>510</x>
+      <y>250</y>
+      <w>260</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+m2=-sum, -cOut 2</panel_attributes>
+    <additional_attributes>10.0;10.0;250.0;10.0</additional_attributes>
+  </element>
+</diagram>
