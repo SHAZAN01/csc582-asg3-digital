@@ -27,6 +27,25 @@ public class Add extends Node implements Element {
             .addAttribute(Keys.BITS);
     // *INDENT-ON*
 
+    /**
+     * The calculation done by the component. The result is not masked yet,
+     * the carry out is taken from it in writeOutputs.
+     */
+    protected interface Operation {
+        /**
+         * Calculates the result.
+         *
+         * @param a       the first operand
+         * @param b       the second operand
+         * @param carryIn the carry-in, 0 or 1
+         * @return the unmasked result
+         */
+        long calc(long a, long b, long carryIn);
+    }
+
+    private static final Operation ADDITION = (a, b, carryIn) -> a + b + carryIn;
+
+    private final Operation operation;
     private final int bits;
     private final ObservableValue sum;
     private final ObservableValue cOut;
@@ -42,6 +61,17 @@ public class Add extends Node implements Element {
      * @param attributes the attributes
      */
     public Add(ElementAttributes attributes) {
+        this(attributes, ADDITION);
+    }
+
+    /**
+     * Creates a new instance which uses the given operation.
+     *
+     * @param attributes the attributes
+     * @param operation  the operation to use
+     */
+    protected Add(ElementAttributes attributes, Operation operation) {
+        this.operation = operation;
         bits = attributes.get(Keys.BITS);
         this.mask = 1 << bits;
 
@@ -51,7 +81,7 @@ public class Add extends Node implements Element {
 
     @Override
     public void readInputs() throws NodeException {
-        value = a.getValue() + b.getValue() + cIn.getValue();
+        value = operation.calc(a.getValue(), b.getValue(), cIn.getValue());
     }
 
     @Override
